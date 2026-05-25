@@ -1,0 +1,169 @@
+@font-face {
+  font-family: futura;
+  src: url(./futura-bold_BsXRo/Futura-Bold/Futura\ Bold.otf);
+}
+
+@font-face {
+  font-family: montserrat;
+  src: url(./Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 95%;
+  width: 95%;
+  border-radius: 20px;
+  /* background-color: red;
+*/
+  /* border: 10px solid black; */
+}
+
+.left {
+  border-radius: 20px 0 0 20px;
+  position: absolute;
+  height: 100%;
+  width: 60%;
+  background-color: #fbc509;
+  overflow: hidden;
+}
+
+.right {
+  border-radius: 0px 20px 20px 0px;
+  height: 100%;
+  width: 40%;
+  background-color: #fbe9b5;
+
+  position: absolute;
+  right: 0;
+}
+
+.item {
+  position: absolute;
+  z-index: 1;
+}
+
+.logo {
+  position: absolute;
+  top: 25px;
+  left: 35px;
+  height: 60px;
+}
+
+.menu {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+
+  height: 40px;
+  width: 35px;
+}
+
+.pika {
+  position: absolute;
+
+  /* border: 10px solid black; */
+  height: 70%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-10%, -50%);
+}
+
+h1 {
+  position: absolute;
+  top: 27%;
+  left: 10%;
+  font-family: futura;
+  font-size: 150px;
+}
+
+#gen1 {
+  font-family: montserrat;
+  font-weight: 700;
+  position: absolute;
+  top: 200px;
+  left: 11%;
+  letter-spacing: 5px;
+}
+
+#desc {
+  position: absolute;
+  top: 50%;
+  left: 11%;
+  font-family: montserrat;
+  font-weight: 400;
+  font-size: large;
+  letter-spacing: 1px;
+}
+
+#date {
+  font-family: montserrat;
+  font-weight: 700;
+  position: absolute;
+  bottom: 270px;
+  left: 20%;
+  letter-spacing: 10px;
+}
+
+#dash {
+  position: absolute;
+  width: 60px;
+  height: 15px;
+  bottom: 272px;
+  left: 11%;
+}
+
+#ball {
+  position: absolute;
+  bottom: -10%;
+  left: 4%;
+  opacity: 20%;
+}
+
+.vertical-nav {
+  position: fixed;
+  right: 30px; /* Distance from the right edge */
+  top: 50%; /* Moves top edge to the middle of screen */
+  transform: translateY(-50%); /* Shifts it back up by half its height to perfectly center it */
+  z-index: 1;
+  text-align: center; /* Ensures content aligns cleanly inside the container */
+}
+
+.dot {
+  display: block; /* Forces each dot onto a new line, stacking them vertically */
+  width: 15px;
+  height: 15px;
+  background-color: #F3C643; /* The lighter yellow color from the design */
+  border-radius: 50%; /* Makes them circular */
+  margin-bottom: 15px; /* Creates the gap between the dots */
+  cursor: pointer;
+  transition: background-all 0.3s ease, transform 0.3s ease;
+}
+
+.dot.active {
+  background-color: #000000; /* Dark color for the active page */
+  transform: scale(1.2); /* Slightly larger */
+}
+
+.dot:last-child {
+  margin-bottom: 0;
+}
+
+.dot:hover {
+  background-color: #000000;
+  transform: scale(2);
+}
